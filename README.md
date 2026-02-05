@@ -1,0 +1,23 @@
+# Full Text Search Mule for Postgres
+
+- make sure you have an up-to-date python v 3.11.x
+    - run `python3 --version` (e.g., `Python 3.11.7`)
+    - it probably runs on `3.12` - I haven't tried it
+- make sure you have postgres 14+ installed and running
+- the database connection is in two places:
+    - in `alembic.ini` (line 63, `sqlalchemy.url`)
+    - in `main.py` (line 93, `engine = create_engine(...)`)
+- change the connection string to reflect what you have
+- to use `pg_dump`, all the `.sql` files are in `db/`
+    - the file `peter.sql` should contain everything you need
+    - there's also a pgAdmin ERD diagram in there
+- to edit/run the app:
+    - create a virtual environment:
+        - run `python3 -m venv .venv`
+        - run `source .venv/bin/activate`
+    - install all python dependencies:
+        - run `pip3 install .` in the directory where `pyproject.toml` is located
+    - use your favorite editor/IDE (like, for example, VS Code)
+    - to create the database with `alembic`:
+        - run `alembic upgrade head`
+    - run `python3 main.py` to start the app; it will open a new window/tab in your browser - you may be asked to confirm that it's OK for the app to open a connection

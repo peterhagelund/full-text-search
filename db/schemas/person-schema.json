@@ -1,0 +1,1347 @@
+{
+    "type": "object",
+    "properties": {
+        "socialdistributionenabled": {
+            "type": "string"
+        },
+        "education": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "educationcountry": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "minor": {
+                        "type": "string"
+                    },
+                    "major": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "school": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "isgraduated": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "degree": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "gpa": {
+                        "type": "number"
+                    },
+                    "graduationdate": {
+                        "format": "date",
+                        "type": "string"
+                    },
+                    "educationstate": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "educationcity": {
+                        "type": "string"
+                    },
+                    "yearscompleted": {
+                        "type": "integer"
+                    },
+                    "educationstartdate": {
+                        "format": "date",
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "birthdate": {
+            "format": "date",
+            "type": "string"
+        },
+        "references": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "referencescity": {
+                        "type": "string"
+                    },
+                    "referencescompany": {
+                        "type": "string"
+                    },
+                    "referencesstreet1": {
+                        "type": "string"
+                    },
+                    "referencesstate": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "referencesfirstname": {
+                        "type": "string"
+                    },
+                    "referencesstreet2": {
+                        "type": "string"
+                    },
+                    "referenceszip": {
+                        "type": "string"
+                    },
+                    "referenceslastname": {
+                        "type": "string"
+                    },
+                    "referencescounty": {
+                        "type": "string"
+                    },
+                    "referencesemail": {
+                        "type": "string"
+                    },
+                    "referencescountry": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "referencesphone": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "field18109": {
+            "format": "date",
+            "type": "string"
+        },
+        "field15635": {
+            "type": "object",
+            "properties": {
+                "amountstring": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "field18104": {
+            "type": "string"
+        },
+        "field15630": {
+            "type": "object",
+            "properties": {
+                "amountstring": {
+                    "type": "string"
+                },
+                "timeframe": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "field17897": {
+            "format": "date",
+            "type": "string"
+        },
+        "salary": {
+            "type": "object",
+            "properties": {
+                "amountstring": {
+                    "type": "string"
+                },
+                "timeframe": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "startdate": {
+            "format": "date",
+            "type": "string"
+        },
+        "field18189": {
+            "type": "string"
+        },
+        "field17891": {
+            "type": "string"
+        },
+        "ssn": {
+            "type": "string"
+        },
+        "field15595": {
+            "media": {
+                "type": "image/*",
+                "binaryEncoding": "base64"
+            },
+            "type": "string"
+        },
+        "division": {
+            "type": "string"
+        },
+        "field18583": {
+            "media": {
+                "type": "application/*",
+                "binaryEncoding": "base64"
+            },
+            "type": "string"
+        },
+        "password": {
+            "type": "string"
+        },
+        "usssn": {
+            "type": "string"
+        },
+        "field30987": {
+            "type": "string"
+        },
+        "i9completionlocation": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "formattedvalue": {
+                    "type": "string"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "sourceportal": {
+            "type": "string"
+        },
+        "field17929": {
+            "media": {
+                "type": "application/*",
+                "binaryEncoding": "base64"
+            },
+            "type": "string"
+        },
+        "hcmorganizationlevel3": {
+            "type": "string"
+        },
+        "hcmorganizationlevel4": {
+            "type": "string"
+        },
+        "field14898": {
+            "format": "date",
+            "type": "string"
+        },
+        "federalmultiplejobs": {
+            "type": "string"
+        },
+        "hcmorganizationlevel1": {
+            "type": "string"
+        },
+        "hcmorganizationlevel2": {
+            "type": "string"
+        },
+        "hcmpaygroup": {
+            "type": "string"
+        },
+        "field15625": {
+            "type": "string"
+        },
+        "field15620": {
+            "type": "string"
+        },
+        "i9businessunit": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "lastname": {
+            "type": "string"
+        },
+        "tags": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string"
+                    },
+                    "formattedvalue": {
+                        "type": "string"
+                    },
+                    "value": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "enddate": {
+            "format": "date",
+            "type": "string"
+        },
+        "folder": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "formattedvalue": {
+                    "type": "string"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "willingtorelocate": {
+            "type": "string"
+        },
+        "hcmcostcenter": {
+            "type": "string"
+        },
+        "gender": {
+            "type": "string"
+        },
+        "userlists": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string"
+                    },
+                    "formattedvalue": {
+                        "type": "string"
+                    },
+                    "value": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "field17715": {
+            "type": "string"
+        },
+        "field31028": {
+            "type": "string"
+        },
+        "field14682": {
+            "type": "string"
+        },
+        "field17953": {
+            "type": "string"
+        },
+        "field17710": {
+            "type": "string"
+        },
+        "login": {
+            "type": "string"
+        },
+        "employeeid": {
+            "type": "string"
+        },
+        "field25700": {
+            "type": "string"
+        },
+        "socialaccounturl": {
+            "type": "string"
+        },
+        "availabledate": {
+            "format": "date",
+            "type": "string"
+        },
+        "bgcresults": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "bgccompleteddate": {
+                        "type": "string"
+                    },
+                    "bgcurl": {
+                        "type": "string"
+                    },
+                    "bgcorderstatus": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "bgcscreeningtype": {
+                        "type": "string"
+                    },
+                    "bgcscreeningresult": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "email": {
+            "type": "string"
+        },
+        "field14833": {
+            "type": "string"
+        },
+        "externalsource": {
+            "type": "string"
+        },
+        "sourcedevice": {
+            "type": "string"
+        },
+        "manager": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "jobtitle": {
+            "type": "string"
+        },
+        "field15645": {
+            "type": "object",
+            "properties": {
+                "amountstring": {
+                    "type": "string"
+                },
+                "timeframe": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "field17704": {
+            "format": "date",
+            "type": "string"
+        },
+        "hcmjobcode": {
+            "type": "string"
+        },
+        "field15640": {
+            "type": "string"
+        },
+        "hcmworkcountry": {
+            "type": "string"
+        },
+        "visastatus": {
+            "type": "string"
+        },
+        "preferredjoblocations": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "preferredjoblocation": {
+                        "type": "object",
+                        "properties": {
+                            "profile": {
+                                "type": "string"
+                            },
+                            "id": {
+                                "type": "integer"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "billrate": {
+            "type": "object",
+            "properties": {
+                "amountstring": {
+                    "type": "string"
+                },
+                "timeframe": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "importedhcmdata": {
+            "type": "string"
+        },
+        "hcmworkstateorprovince": {
+            "type": "string"
+        },
+        "hcmdepartment": {
+            "type": "string"
+        },
+        "addresses": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "addresscity": {
+                        "type": "string"
+                    },
+                    "addresszip": {
+                        "type": "string"
+                    },
+                    "addresscounty": {
+                        "type": "string"
+                    },
+                    "addressstate": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "addresscountry": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "addresstype": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "addressstreet2": {
+                        "type": "string"
+                    },
+                    "addressstreet1": {
+                        "type": "string"
+                    },
+                    "primary": {
+                        "type": "boolean"
+                    }
+                }
+            }
+        },
+        "aliases": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "aliaseslastname": {
+                        "type": "string"
+                    },
+                    "aliasesdateto": {
+                        "format": "date",
+                        "type": "string"
+                    },
+                    "aliasesdatefrom": {
+                        "format": "date",
+                        "type": "string"
+                    },
+                    "aliasesfirstname": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "disability": {
+            "type": "string"
+        },
+        "rating": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "ratingvalue": {
+                        "type": "integer"
+                    },
+                    "ratingnote": {
+                        "type": "string"
+                    },
+                    "ratingcreator": {
+                        "type": "object",
+                        "properties": {
+                            "profile": {
+                                "type": "string"
+                            },
+                            "id": {
+                                "type": "integer"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "externalid": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string"
+        },
+        "hiredate": {
+            "format": "date",
+            "type": "string"
+        },
+        "federaltotaldependentwithholding": {
+            "type": "string"
+        },
+        "hcmworklocation": {
+            "type": "string"
+        },
+        "i9url": {
+            "type": "string"
+        },
+        "field15705": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "hiringmanagerdivision": {
+            "type": "string"
+        },
+        "field17966": {
+            "type": "string"
+        },
+        "field15700": {
+            "format": "date",
+            "type": "string"
+        },
+        "field15667": {
+            "format": "date",
+            "type": "string"
+        },
+        "field17720": {
+            "type": "string"
+        },
+        "polocation": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "field19344": {
+            "type": "string"
+        },
+        "i9nextactionduedate": {
+            "format": "date",
+            "type": "string"
+        },
+        "addresshistory": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "addresshistorycity": {
+                        "type": "string"
+                    },
+                    "addresshistorystreet": {
+                        "type": "string"
+                    },
+                    "addresshistoryzip": {
+                        "type": "string"
+                    },
+                    "addresshistorydateto": {
+                        "format": "date",
+                        "type": "string"
+                    },
+                    "addresshistorycountry": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "addresshistorystate": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "addresshistorydatefrom": {
+                        "format": "date",
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "field18099": {
+            "type": "object",
+            "properties": {
+                "amountstring": {
+                    "type": "string"
+                },
+                "timeframe": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "integrationpassword": {
+            "type": "string"
+        },
+        "i9completioncode": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "formattedvalue": {
+                    "type": "string"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "veteran": {
+            "type": "string"
+        },
+        "i9worksite": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "field18094": {
+            "format": "date",
+            "type": "string"
+        },
+        "field27035": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "workexperience": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "workenddate": {
+                        "format": "date",
+                        "type": "string"
+                    },
+                    "workcountry": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "workemployer": {
+                        "type": "string"
+                    },
+                    "worktitle": {
+                        "type": "string"
+                    },
+                    "workcity": {
+                        "type": "string"
+                    },
+                    "workstartingsalary": {
+                        "type": "object",
+                        "properties": {
+                            "amountstring": {
+                                "type": "string"
+                            },
+                            "timeframe": {
+                                "type": "string"
+                            },
+                            "amount": {
+                                "type": "number"
+                            },
+                            "currency": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "workstate": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "abbrev": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "workstartdate": {
+                        "format": "date",
+                        "type": "string"
+                    },
+                    "workdescription": {
+                        "type": "string"
+                    },
+                    "workendingsalary": {
+                        "type": "object",
+                        "properties": {
+                            "amountstring": {
+                                "type": "string"
+                            },
+                            "timeframe": {
+                                "type": "string"
+                            },
+                            "amount": {
+                                "type": "number"
+                            },
+                            "currency": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "supervisor": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "i9nextaction": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "formattedvalue": {
+                    "type": "string"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "field14767": {
+            "type": "object",
+            "properties": {
+                "amountstring": {
+                    "type": "string"
+                },
+                "timeframe": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "field15615": {
+            "format": "date",
+            "type": "string"
+        },
+        "note": {
+            "type": "string"
+        },
+        "skillset": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "skilllevel": {
+                        "type": "string"
+                    },
+                    "skill": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "hcmjobtitleid": {
+            "type": "string"
+        },
+        "firstname": {
+            "type": "string"
+        },
+        "phones": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "phonetype": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "phoneextension": {
+                        "type": "string"
+                    },
+                    "phonenumber": {
+                        "type": "string"
+                    },
+                    "primary": {
+                        "type": "boolean"
+                    }
+                }
+            }
+        },
+        "hcmemployeeid": {
+            "type": "string"
+        },
+        "title": {
+            "type": "string"
+        },
+        "field18166": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string"
+                    },
+                    "formattedvalue": {
+                        "type": "string"
+                    },
+                    "value": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "groupinformation": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string"
+                    },
+                    "formattedvalue": {
+                        "type": "string"
+                    },
+                    "value": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "field14762": {
+            "type": "object",
+            "properties": {
+                "amountstring": {
+                    "type": "string"
+                },
+                "timeframe": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "hcmpositionnameid": {
+            "type": "string"
+        },
+        "field25621": {
+            "type": "string"
+        },
+        "originalhiredate": {
+            "format": "date",
+            "type": "string"
+        },
+        "integrationusername": {
+            "type": "string"
+        },
+        "profilepicture": {
+            "media": {
+                "type": "image/*",
+                "binaryEncoding": "base64"
+            },
+            "type": "string"
+        },
+        "field17907": {
+            "type": "string"
+        },
+        "field18717": {
+            "type": "string"
+        },
+        "race": {
+            "type": "string"
+        },
+        "field17902": {
+            "type": "string"
+        },
+        "field18716": {
+            "type": "string"
+        },
+        "poenddate": {
+            "format": "date",
+            "type": "string"
+        },
+        "recruiter": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "field17467": {
+            "type": "string"
+        },
+        "middlename": {
+            "type": "string"
+        },
+        "sourcename": {
+            "type": "string"
+        },
+        "salarygrade": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "formattedvalue": {
+                    "type": "string"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "licensecertification": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "licensenumber": {
+                        "type": "string"
+                    },
+                    "licensetype": {
+                        "type": "string"
+                    },
+                    "stateissued": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    },
+                    "licensecertstatus": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "string"
+                            },
+                            "formattedvalue": {
+                                "type": "string"
+                            },
+                            "value": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "federalotherincome": {
+            "type": "string"
+        },
+        "postartdate": {
+            "format": "date",
+            "type": "string"
+        },
+        "hcmorganization": {
+            "type": "string"
+        },
+        "logingroup": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "abbrev": {
+                    "type": "string"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "field26286": {
+            "type": "string"
+        },
+        "location": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        },
+        "federaldeductions": {
+            "type": "string"
+        },
+        "sourcechannel": {
+            "type": "string"
+        },
+        "sourceperson": {
+            "type": "object",
+            "properties": {
+                "profile": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "value": {
+                    "type": "string"
+                }
+            }
+        }
+    }
+}

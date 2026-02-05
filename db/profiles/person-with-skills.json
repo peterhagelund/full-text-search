@@ -1,0 +1,169 @@
+{
+    "firstname": "Chris",
+    "addresses": [
+        {
+            "addresscity": "Baltimore",
+            "entry": 75035,
+            "addresszip": "21201",
+            "addressstate": {
+                "id": "D41001023",
+                "abbrev": "MD",
+                "value": "Maryland"
+            },
+            "addresscountry": {
+                "id": "D41001",
+                "abbrev": "US",
+                "value": "United States"
+            },
+            "addresstype": {
+                "id": "D84002",
+                "formattedvalue": "Home",
+                "value": "Home"
+            },
+            "addressstreet1": "24 Bolton Street",
+            "primary": true
+        }
+    ],
+    "skillset": [
+        {
+            "entry": 39306,
+            "skill": {
+                "id": "C19265",
+                "formattedvalue": "Marketing",
+                "value": "Marketing"
+            }
+        },
+        {
+            "entry": 39307,
+            "skill": {
+                "id": "C19329",
+                "formattedvalue": "Online Marketing",
+                "value": "Online Marketing"
+            }
+        },
+        {
+            "entry": 39308,
+            "skill": {
+                "id": "C8898",
+                "formattedvalue": "Basic Skills - Writing",
+                "value": "Basic Skills - Writing"
+            }
+        },
+        {
+            "entry": 39309,
+            "skill": {
+                "id": "C19362",
+                "formattedvalue": "Social Media",
+                "value": "Social Media"
+            }
+        },
+        {
+            "entry": 39310,
+            "skill": {
+                "id": "C19366",
+                "formattedvalue": "Trade Shows",
+                "value": "Trade Shows"
+            }
+        },
+        {
+            "entry": 39311,
+            "skill": {
+                "id": "C20934",
+                "formattedvalue": "Creative",
+                "value": "Creative"
+            }
+        },
+        {
+            "entry": 39312,
+            "skill": {
+                "id": "C19176",
+                "formattedvalue": "Media",
+                "value": "Media"
+            }
+        },
+        {
+            "entry": 39313,
+            "skill": {
+                "id": "C19276",
+                "formattedvalue": "Education",
+                "value": "Education"
+            }
+        },
+        {
+            "entry": 39314,
+            "skill": {
+                "id": "C19213",
+                "formattedvalue": "Sales",
+                "value": "Sales"
+            }
+        },
+        {
+            "entry": 39315,
+            "skill": {
+                "id": "C20975",
+                "formattedvalue": "Advertising",
+                "value": "Advertising"
+            }
+        },
+        {
+            "entry": 39316,
+            "skill": {
+                "id": "C21332",
+                "formattedvalue": "Budgets",
+                "value": "Budgets"
+            }
+        },
+        {
+            "entry": 39317,
+            "skill": {
+                "id": "C21431",
+                "formattedvalue": "Acquisitions",
+                "value": "Acquisitions"
+            }
+        },
+        {
+            "entry": 39318,
+            "skill": {
+                "id": "C25848",
+                "formattedvalue": "Cashier",
+                "value": "Cashier"
+            }
+        },
+        {
+            "entry": 39319,
+            "skill": {
+                "id": "C19321",
+                "formattedvalue": "Com",
+                "value": "Com"
+            }
+        }
+    ],
+    "jobtitle": "Associate",
+    "phones": [
+        {
+            "phonetype": {
+                "id": "D83002",
+                "formattedvalue": "Home",
+                "value": "Home"
+            },
+            "entry": 2797,
+            "phonenumber": "(303) 555-1936",
+            "primary": true
+        }
+    ],
+    "workexperience": [
+        {
+            "entry": 19619,
+            "workemployer": "Best Buy"
+        }
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "title": "The current profile being viewed.",
+            "url": "https://api.icims.com/customers/10766/people/171"
+        }
+    ],
+    "email": "emp171@person.icims.com",
+    "lastname": "Bartholomew"
+}
